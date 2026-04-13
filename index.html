@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Manager</title>
+        <link rel="stylesheet" href="index.css">
+
+        
+    </head>
+<body>
+    <div class="container">
+    <h2>Student Manager</h2>
+     
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="number" id="age" placeholder="Enter age">
+    <input type="file" id="image">
+    <button onclick="addStudent()">Add/update</button>
+    <button onclick="toggleMode()" id="modebtn"> Dark Mode</button>
+    <input type="text" id="search" placeholder="Search..." onkeyup="searchStudents()">
+    
+     <div id="cardContainer"></div>
+   
+   </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
